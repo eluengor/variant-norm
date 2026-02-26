@@ -1,0 +1,10 @@
+API/data/
+API/results
+
+singularity/data/
+singularity/ensembl-vep/
+singularity/results/
+
+.vscode/
+singularity/.vscode
+API/.vscode
