@@ -1,8 +1,8 @@
-# GP2 Variant Annotation Pipeline
+# Variant Annotation Pipeline
 
 ## Description
 
-This script is born from the necessity to standarize and automate the variant annotation of genetic variants provided by the GP2 project in order to facilitate comprehension from a clinical perspective. This pipeline provides a automatic and reproducible way to process GP2 reports (CSV).
+This script was developed to address the need for standardized and automated annotation of genetic variants, bridging the gap between raw data reports and clinical interpretation. By providing an automated and reproducible pipeline, this tool simplifies the processing of variant-heavy CSV files, ensuring that genetic data is consistent, normalized, and easy to comprehend from a medical and research perspective.
 
 
 ## Installation
